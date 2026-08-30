@@ -1,0 +1,20 @@
+# Rojo / build artifacts
+*.rbxl
+*.rbxlx.lock
+/build/
+/build.rbxlx
+/*.build.rbxlx
+/place.rbxlx
+/sourcemap.json
+
+# Rokit / tooling
+/.rokit/
+
+# Node (bridge script deps, if any)
+/node_modules/
+
+# Editor / OS
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
